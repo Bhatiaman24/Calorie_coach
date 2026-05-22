@@ -1,0 +1,131 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(45deg, #0d2c54, #003d73, #00204d);
+    background-size: 300% 300%;
+    animation: gradientBackground 15s ease infinite;
+    height: 100vh;
+    color: #fff;
+}
+
+@keyframes gradientBackground {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Ensure the form container takes full height */
+.full-height {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Styling the form container */
+.form-container {
+    background-color: rgba(0, 0, 0, 1); /* Slightly transparent dark background */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(255, 204, 0, 0.6); /* Golden shadow */
+    width: 80%;
+    max-width: 600px;
+    animation: fadeIn 1s ease-in, shadowGlow 2s ease-in-out infinite; /* Added glow animation */
+}
+
+/* Heading style */
+.heading {
+    font-size: 2.5rem;
+    color: #ffcc00; /* Golden color */
+    margin-bottom: 20px;
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Golden shadow glow animation */
+@keyframes shadowGlow {
+    0% {
+        box-shadow: 0 15px 30px rgba(255, 204, 0, 0.6);
+    }
+    50% {
+        box-shadow: 0 25px 50px rgba(255, 204, 0, 0.9);
+    }
+    100% {
+        box-shadow: 0 15px 30px rgba(255, 204, 0, 0.6);
+    }
+}
+
+/* Label styles */
+label {
+    font-size: 1.1rem;
+    color: #ffcc00; /* Golden color for visibility */
+    font-weight: bold; /* Highlight the labels */
+    display: block;
+    margin-bottom: 10px; /* Add spacing below labels */
+    transition: color 0.3s ease; /* Smooth color transition */
+}
+
+label:hover {
+    color: #ffe066; /* Slightly brighter gold on hover */
+}
+
+/* Animations for form inputs */
+input, select {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #fff;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+input:focus, select:focus {
+    background-color: #003d73;
+    transform: scale(1.05);
+}
+
+/* Button animations */
+button {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 1.2rem;
+    background-color: #ffcc00;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 10px 20px rgba(255, 204, 0, 0.5); /* Golden shadow for buttons */
+}
+
+button:hover {
+    background-color: #e68900;
+    transform: scale(1.1); /* Scale up effect */
+    box-shadow: 0 15px 30px rgba(255, 204, 0, 0.8); /* Glow effect on hover */
+}
+
+button:active {
+    background-color: #e68900;
+    transform: scale(1.05); /* Slight shrink effect when clicked */
+    box-shadow: 0 10px 20px rgba(255, 204, 0, 0.5);
+}

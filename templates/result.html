@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculated Calorie Intake</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style3.css') }}">
+</head>
+<body>
+    <div class="full-height">
+        <div class="form-container">
+            <h1 class="heading">Your Calorie Intake</h1>
+            <p class="calorie-highlight">Your adjusted calorie intake is:</p>
+            <p class="adjusted-calories">{{ adjusted_calories }} kcal</p>
+            <a href="/thank_you" class="btn">Done</a>
+        </div>
+    </div>
+</body>
+</html>

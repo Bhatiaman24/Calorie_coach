@@ -1,0 +1,154 @@
+/* General styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(45deg, #0d2c54, #003d73, #00204d);
+    background-size: 300% 300%;
+    animation: gradientBackground 15s ease infinite;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+@keyframes gradientBackground {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Container for the thank you message */
+.thank-you-container {
+    background-color: rgba(0, 0, 0, 0.7); /* Dark background for contrast */
+    padding: 40px;
+    border-radius: 12px;
+    width: 80%;
+    max-width: 600px;
+    text-align: center;
+    animation: fadeIn 1.5s ease-in, shadowGlow 2s ease-in-out infinite; /* Glow effect */
+    
+    /* 3D effect */
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 8px 15px rgba(0, 0, 0, 0.3); /* Multiple shadows for depth */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for transform */
+}
+
+/* Hover effect to scale up */
+.thank-you-container:hover {
+    transform: scale(1.1); /* Scale effect on hover */
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.8), 0 15px 30px rgba(0, 0, 0, 0.5); /* Enhanced shadow effect */
+}
+
+/* Heading animation */
+.thank-you-heading {
+    font-size: 2.5rem;
+    color: #ffcc00; /* Golden color */
+    margin-bottom: 20px;
+    animation: fadeIn 1s ease-in, bounce 2s ease-in-out infinite, pulse 2s infinite; /* Bounce and pulse effect */
+    text-shadow: 2px 2px 10px rgba(255, 204, 0, 0.7); /* Adding glow */
+}
+
+/* Subtext and message animation */
+.thank-you-message,
+.thank-you-subtext {
+    font-size: 1.2rem;
+    color: #ddd; /* Lighter text for contrast */
+    margin-bottom: 30px;
+    animation: fadeInUp 2s ease-in-out forwards; /* Stay visible */
+    opacity: 1;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Done Button animation */
+.done-button {
+    display: inline-block;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    background-color: #ff9900;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 10px 20px rgba(255, 204, 0, 0.5); /* Golden shadow for buttons */
+    animation: buttonGlow 1.5s ease-in-out infinite; /* Added button glow */
+}
+
+.done-button:hover {
+    background-color: #e68900;
+    transform: scale(1.05); /* Scale effect */
+    box-shadow: 0 15px 30px rgba(255, 204, 0, 0.8); /* Glow effect */
+}
+
+.done-button:active {
+    background-color: #e68900;
+    transform: scale(1.02); /* Slight shrink effect on click */
+}
+
+/* Animations for elements */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes shadowGlow {
+    0% {
+        box-shadow: 0 15px 30px rgba(255, 204, 0, 0.6);
+    }
+    50% {
+        box-shadow: 0 25px 50px rgba(255, 204, 0, 0.9);
+    }
+    100% {
+        box-shadow: 0 15px 30px rgba(255, 204, 0, 0.6);
+    }
+}
